@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bus Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🚌 Bus Ticket Booking</h1>
+
+  <!-- Search -->
+  <div class="search">
+    <input type="text" id="from" placeholder="From">
+    <input type="text" id="to" placeholder="To">
+    <input type="date" id="date">
+    <button onclick="searchBus()">Search</button>
+  </div>
+
+  <!-- Bus List -->
+  <div id="busList"></div>
+</div>
+
+<!-- Seat Modal -->
+<div id="seatModal" class="modal">
+  <div class="modal-content">
+    <h2>Select Seats</h2>
+    <div id="seats" class="seats"></div>
+
+    <p>Total Fare: ₹<span id="total">0</span></p>
+
+    <button onclick="confirmBooking()">Confirm Booking</button>
+    <button class="close" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<script src="Script.js"></script>
+</body>
+</html>
+
